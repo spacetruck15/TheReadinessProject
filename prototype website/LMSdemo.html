@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>LMS Dashboard | The Readiness Project</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="srcs/logo.jpeg">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1 class="logo">The Readiness Project</h1>
+      <nav>
+        <a href="#">Dashboard</a>
+        <a href="#">Simulations</a>
+        <a href="#">Calendar</a>
+        <a href="#">Profile</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Welcome Section -->
+  <section class="lms-hero">
+    <div class="welcome">
+      <h2>Welcome back, <span class="highlight">Learner!</span></h2>
+      <p>Continue where you left off and track your corporate readiness journey.</p>
+      <button class="cta">Continue Learning</button>
+    </div>
+  </section>
+
+<section class="progress-section">
+  <h2>Your Progress</h2>
+  <div class="progress-bar">
+    <div class="progress-fill" style="width: 68%;"></div> <!-- adjust % as needed -->
+  </div>
+  <p class="progress-text">68% Complete</p>
+</section>
+
+  <!-- Scoreboard Section -->
+<section class="scoreboard-section">
+  <h2>🏆 Leaderboard 🏆</h2>
+  <div class="scoreboard-grid">
+    
+    <!-- Daily -->
+    <div class="scoreboard-card">
+      <h3>Daily</h3>
+      <div class="scoreboard-list">
+        <div class="row highlight"><span class="name1">🥇 You</span><span class="score1">980 pts</span></div>
+        <div class="row"><span class="name">🥈 Riya Sharma</span><span class="score">940 pts</span></div>
+        <div class="row"><span class="name">🥉 Aarav Patel</span><span class="score">920 pts</span></div>
+        <div class="row"><span class="name">Sneha Nair</span><span class="score">905 pts</span></div>
+        <div class="row"><span class="name">Karan Mehta</span><span class="score">880 pts</span></div>
+        <div class="row"><span class="name">Priya Das</span><span class="score">860 pts</span></div>
+        <div class="row"><span class="name">Aditya Rao</span><span class="score">850 pts</span></div>
+      </div>
+    </div>
+
+    <!-- Weekly -->
+    <div class="scoreboard-card">
+      <h3>Weekly</h3>
+      <div class="scoreboard-list">
+        <div class="row highlight"><span class="name1">🥇 Riya Sharma</span><span class="score1">6700 pts</span></div>
+        <div class="row"><span class="name">🥈 You</span><span class="score">6520 pts</span></div>
+        <div class="row"><span class="name">🥉 Aarav Patel</span><span class="score">6410 pts</span></div>
+        <div class="row"><span class="name">Sneha Nair</span><span class="score">6300 pts</span></div>
+        <div class="row"><span class="name">Karan Mehta</span><span class="score">6250 pts</span></div>
+        <div class="row"><span class="name">Priya Das</span><span class="score">6100 pts</span></div>
+        <div class="row"><span class="name">Aditya Rao</span><span class="score">6030 pts</span></div>
+      </div>
+    </div>
+
+    <!-- All-Time -->
+    <div class="scoreboard-card">
+      <h3>All-Time</h3>
+      <div class="scoreboard-list">
+        <div class="row highlight"><span class="name1">🥇 Riya Sharma</span><span class="score1">19,450 pts</span></div>
+        <div class="row"><span class="name">🥈 Aarav Patel</span><span class="score">19,200 pts</span></div>
+        <div class="row"><span class="name">🥉 Sneha Nair</span><span class="score">18,880 pts</span></div>
+        <div class="row"><span class="name">Karan Mehta</span><span class="score">18,560 pts</span></div>
+        <div class="row"><span class="name">You</span><span class="score">18,300 pts</span></div>
+        <div class="row"><span class="name">Priya Das</span><span class="score">17,950 pts</span></div>
+        <div class="row"><span class="name">Aditya Rao</span><span class="score">17,500 pts</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="calendar-section">
+  <h2>📅 Upcoming Schedule 📅</h2>
+  <h1>November</h1>
+  <table class="calendar-table">
+    <thead>
+      <tr>
+        <th>Sun</th>
+        <th>Mon</th>
+        <th>Tue</th>
+        <th>Wed</th>
+        <th>Thu</th>
+        <th>Fri</th>
+        <th>Sat</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td></td><td></td><td></td><td></td><td></td><td></td><td>1</td>
+      </tr>
+      <tr>
+        <td>2</td><td>3<br><span class="event">Salary Negotiation</span></td>
+        <td>4</td><td>5</td><td>6</td><td>7</td><td>8</td>
+      </tr>
+      <tr>
+        <td>9</td><td>10</td><td>11</td><td>12</td>
+        <td>13<br><span class="event">Team Communication</span></td>
+        <td>14</td><td>15</td>
+      </tr>
+      <tr>
+        <td>16</td><td>17</td><td>18</td><td>19</td>
+        <td>20</td><td>21</td><td>22</td>
+      </tr>
+      <tr>
+        <td>23</td><td>24</td><td>25<br><span class="event">Workplace Ethics</span></td>
+        <td>26</td><td>27</td><td>28</td><td>29</td>
+      </tr>
+      <tr>
+        <td>30</td><td></td><td></td><td></td>
+        <td></td><td></td><td></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 The Readiness Project | Mumbai</p>
+  </footer>
+</body>
+</html>

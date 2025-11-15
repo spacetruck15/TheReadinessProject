@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>The Readiness Project</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="srcs/logo.jpeg">
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const elements = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    elements.forEach(el => observer.observe(el));
+  });
+</script>
+
+
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1 class="logo">The Readiness Project</h1>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Features</a>
+        <a href="LMSdemo.html" target="_blank">Learning Platform</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content fade-in">
+      <h2>Prepare for the Corporate World: the Smart Way.</h2>
+      <p>Experience real-world workplace challenges through immersive, gamified simulations that build job readiness before you step in.</p>
+      <button class="cta">Start Learning</button>
+    </div>
+    <div class="hero-image">
+      <img src="srcs/heroimage1.jpg" alt="Corporate Simulation">
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features fade-in">
+    <h2>What Makes Us Different</h2>
+    <div class="feature-grid">
+      <div class="feature">
+<img src="srcs/feature1.png" alt="gamified learning" class="feature-icon">
+        <h3>Gamified Learning</h3>
+        <p>Interactive missions like salary negotiation and HR challenges that feel like the real thing.</p>
+      </div>
+      <div class="feature">
+<img src="srcs/feature3.png" alt="skill mastery" class="feature-icon">
+        <h3>Skill Mastery</h3>
+        <p>Develop key skills like communication, decision-making, and teamwork through real scenarios.</p>
+      </div>
+      <div class="feature">
+<img src="srcs/feature2.png" alt="career growth" class="feature-icon">
+        <h3>Career Growth</h3>
+        <p>Track your progress, earn badges, and become job-ready with measurable outcomes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="why-section fade-in">
+  <div class="why-content">
+<div class="why-image">
+<img src="srcs/logo.jpeg" alt="the readiness project logo">
+</div>
+    <div class="why-text">
+      <h2>Why The Readiness Project?</h2>
+      <p>Our simulator bridges the gap between academics and the corporate world. Experience real-world HR interactions, negotiations, and teamwork through immersive, gamified learning.</p>
+    </div>
+</div>
+  </section>
+
+<!-- Join Now -->
+ <section class="hero">
+    <div class="hero-content fade-in">
+      <h2>Register now to begin your corporate readiness journey.</h2>
+    </div>
+<div class="register">
+<form class="register-form">
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+    <label for="contact">Contact Number</label>
+    <input type="text" id="contact" name="contact" placeholder="Enter your number" required>
+
+    <label for="email">Email Address</label>
+    <input type="text" id="email" name="email" placeholder="Enter your email" required>
+
+    <label for="location">Location</label>
+    <select id="location" name="location" required>
+      <option value="">Select your location</option>
+      <option value="mumbai">Mumbai</option>
+      <option value="delhi">Delhi</option>
+      <option value="bangalore">Bangalore</option>
+      <option value="hyderabad">Hyderabad</option>
+      <option value="chennai">Chennai</option>
+      <option value="pune">Pune</option>
+      <option value="other">Other</option>
+    </select>
+
+    <button type="submit" class="register-btn">Submit</button>
+  </form>
+</div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 The Readiness Project | Mumbai</p>
+  </footer>
+</body>
+</html>

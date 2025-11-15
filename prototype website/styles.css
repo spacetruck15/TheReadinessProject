@@ -1,0 +1,483 @@
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  src: (MONTSERRAT.OTF);
+  background-color: #ffffff;
+  color: #222;
+}
+
+/* Header */
+header {
+  background: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header .container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.8rem;
+  color: #4a3aff;
+}
+
+nav a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #4a3aff;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5rem 8%;
+  background: linear-gradient(135deg, #4a3aff, #7f6cff);
+  color: white;
+}
+
+.hero-content {
+  max-width: 50%;
+}
+
+.hero-content h2 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.cta {
+  background: white;
+  color: #4a3aff;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 40px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta:hover {
+  background: #f0f0f0;
+}
+
+.hero-image img {
+  width: 450px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Features */
+.features {
+  text-align: center;
+  padding: 5rem 8%;
+  background: #f8f8ff;
+}
+
+.feature-icon {
+  width: 70px;
+  margin-bottom: 15px;
+}
+
+.features h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #4a3aff;
+  margin-bottom: 3rem;
+}
+
+.feature-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.feature {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  width: 300px;
+  transition: transform 0.3s ease;
+}
+
+.feature:hover {
+  transform: translateY(-8px);
+}
+
+.feature h3 {
+  font-size: 1.4rem;
+  color: #4a3aff;
+  margin-bottom: 1rem;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Smooth color transitions */
+.cta {
+  transition: all 0.4s ease-in-out;
+}
+
+.cta:hover {
+  background: linear-gradient(90deg, #5a3dff, #b35dff);
+  color: white;
+  box-shadow: 0 0 25px rgba(179, 93, 255, 0.6);
+}
+
+/* Feature cards smooth hover */
+.feature {
+  transition: all 0.4s ease-in-out;
+}
+
+.feature:hover {
+  /* background: linear-gradient(135deg, #f7f3ff, #fdf6ff); */
+  transform: translateY(-10px);
+  box-shadow: 0 10px 35px rgba(179, 93, 255, 0.2);
+}
+
+/* LMS Hero */
+.lms-hero {
+  background: linear-gradient(135deg, #5a3dff, #b35dff);
+  color: white;
+  text-align: center;
+  padding: 6rem 8%;
+}
+
+.lms-hero h2 {
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.lms-hero p {
+  font-size: 1.3rem;
+  margin: 1.2rem 0 2rem;
+}
+
+.highlight {
+  color: #ffd6ff;
+}
+
+/* Scoreboard */
+.scoreboard-section {
+  text-align: center;
+  margin: 60px auto;
+  max-width: 1100px;
+}
+
+.scoreboard-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.scoreboard-card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  flex: 1;
+  min-width: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.scoreboard-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(179, 93, 255, 0.2);
+}
+
+.scoreboard-card h3 {
+  color: #5a3dff;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.scoreboard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;   /* 🟣 separates name and score */
+  align-items: center;
+  background: #f9f7ff;
+  padding: 10px 15px;
+  border-radius: 10px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.row:hover {
+  background: linear-gradient(90deg, #b35dff, #5a3dff);
+  color: white;
+  transform: translateY(-3px);
+}
+
+.row:hover .name, .row:hover .score {
+color: white;
+}
+
+.name {
+  font-weight: 500;
+  color: #333;
+}
+
+.name1 {
+  font-weight: 750;
+  color: #fff;
+}
+
+.score {
+  font-weight: 600;
+  color: #5a3dff;
+}
+
+.score1 {
+  font-weight: 750;
+  color: #fff;
+}
+
+.highlight {
+  background: linear-gradient(90deg, #5a3dff, #b35dff);
+  color: white;
+  font-weight: 600;
+}
+.scoreboard-card li:hover {
+  background: linear-gradient(90deg, #5a3dff, #b35dff);
+  color: white;
+}
+
+.scoreboard-card li:first-child {
+  background: linear-gradient(90deg, #5a3dff, #b35dff);
+  color: white;
+  font-weight: 600;
+}
+
+.calendar-section {
+  text-align: center;
+  margin: 60px auto;
+  max-width: 1200px;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.calendar-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+}
+
+.calendar-table th, .calendar-table td {
+  border: 1px solid #e0e0e0;
+  padding: 20px;
+  height: 100px;
+  width: 14.28%;
+  vertical-align: top;
+  position: relative;
+  transition: background 0.3s ease;
+  box-sizing: border-box;
+}
+
+.calendar-table th {
+  background: #f9f7ff;
+  color: #5a3dff;
+  font-weight: 600;
+}
+
+.calendar-table td:hover {
+  background: linear-gradient(135deg, #f7f0ff, #fdf6ff);
+}
+
+.event {
+  display: block;
+  background: linear-gradient(90deg, #5a3dff, #b35dff);
+  color: white;
+  padding: 6px 10px;
+  border-radius: 8px;
+  margin-top: 8px;
+  font-size: 0.85rem;
+  box-shadow: 0 0 10px rgba(179, 93, 255, 0.3);
+}
+
+.progress-section {
+  text-align: center;
+  margin: 60px auto 40px;
+  max-width: 700px;
+}
+
+.progress-bar {
+  background: #f0ecff;
+  border-radius: 50px;
+  overflow: hidden;
+  height: 25px;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.1);
+  margin-top: 15px;
+}
+
+@keyframes fillProgress {
+  from { width: 0%; }
+  to { width: 68% }
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #5a3dff, #b35dff);
+  border-radius: 50px;
+  animation: fillProgress 2s ease-out forwards;
+}
+
+.progress-text {
+  margin-top: 10px;
+  font-weight: 600;
+  color: #5a3dff;
+  font-size: 1rem;
+}
+
+.why-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 10%;
+  background-color: #f8f8ff;
+}
+
+.why-content {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  max-width: 1200px;
+}
+
+.why-text {
+  flex: 1;
+}
+
+.why-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #4b2cff;
+}
+
+.why-text p {
+  font-size: 1.2rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.why-image {
+  flex: 1;
+}
+
+.why-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(120, 60, 255, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.why-image img:hover {
+  transform: scale(1.05);
+}
+
+.register {
+width: 900px;
+padding: 80px;
+}
+
+.register-form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.register-form label {
+  text-align: left;
+  font-size: 1rem;
+  color: #fff;
+  font-weight: 600;
+}
+
+.register-form input,
+.register-form select {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  width: 100%;
+  font-family: 'Montserrat', sans-serif;
+  transition: border 0.3s ease;
+}
+
+.register-form input:focus,
+.register-form select:focus {
+  border-color: #7a3cff;
+  outline: none;
+}
+
+.register-btn {
+  background: white;
+  color: #5a3dff;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.register-btn:hover {
+  color: white;
+  transform: scale(1.03);
+  background: linear-gradient(90deg, #b35dff, #5a3dff);
+}
+
+/* Footer */
+footer {
+  background: #4a3aff;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  font-weight: 600;
+}
